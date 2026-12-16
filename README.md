@@ -7,11 +7,11 @@ Structure: Subject → Trigger opener → Pain mirror → One proof → Soft CTA
 ## Run
 
 ```bash
-python3 generate.py   # writes output/entry.txt and verifies the 1000-char limit
+python3 main.py   # writes output/entry.txt and verifies the 1000-char limit
 ```
 
 ## Files
 
-- `generate.py` — the program that produces the entry
+- `main.py` — the program that produces the entry
 - `output/entry.txt` — the generated formula
 - `LICENSE` — MIT

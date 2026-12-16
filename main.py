@@ -25,7 +25,7 @@ Rules: one trigger, one proof, one ask. No attachments, no calendar link in emai
 
 def main():
     assert len(ENTRY) <= 1000, f"entry too long: {len(ENTRY)} chars"
-    out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or ("/output" if os.path.isdir("/output") else os.path.join(os.path.dirname(os.path.abspath(__file__)), "output"))
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
