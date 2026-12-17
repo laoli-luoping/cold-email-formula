@@ -2,26 +2,26 @@
 """Writes the contest entry to output/entry.txt (<=1000 characters)."""
 import os
 
-ENTRY = """THE 4-LINE COLD EMAIL — any B2B sales team can send this
+ENTRY = """THE 4-LINE COLD EMAIL — fill 5 blanks, send in 60 seconds
 
-Subject lines (pick one):
-1. {{firstName}}, quick idea for {{company}}'s {{painArea}}
-2. Saw {{trigger}} — worth a 12-min look?
-3. How {{peerCompany}} cut {{metric}} by {{result}}
+SUBJECT (pick one):
+1. {{firstName}}, one idea for {{company}}'s {{painArea}}
+2. {{company}} + {{trigger}} = ?
+3. How {{peerCompany}} fixed {{painArea}} in {{timeframe}}
 
-Line 1 — Trigger opener (personalize in 20 seconds):
-"Noticed {{trigger: new hire / funding / new location / tech change}} at {{company}} — teams usually feel {{pain}} right after that."
+OPENER (trigger: new hire, funding, new location, tech change):
+"Saw {{company}} just {{trigger}} — congrats. Teams at that stage usually hit {{pain}} within weeks."
 
-Line 2 — Pain mirror:
-"Most {{role}}s tell us {{pain}} eats about {{hours}} a week once {{trigger}} hits."
+BODY (pain, then one proof):
+"Most {{role}}s lose {{hours}} a week to {{pain}} once {{trigger}} lands. {{peerCompany}} cut that to {{result}} with {{product}} — live in {{timeframe}}, no new headcount."
 
-Line 3 — One proof:
-"{{peerCompany}} fixed it with {{product}}: {{metric}} improved {{result}} in {{timeframe}}."
+CTA (one ask, zero friction):
+"Want the 12-minute walkthrough? Reply 'send' for the 1-page breakdown — no call needed."
 
-Line 4 — Soft CTA:
-"Open to a 12-min look at how they'd set it up for {{company}}? If it's not useful, I'll close the loop."
+FOLLOW-UP (day 3, same thread):
+"Quick bump, {{firstName}} — the {{peerCompany}} breakdown is ready when you are. If {{painArea}} isn't a priority this quarter, say so and I'll close the loop."
 
-Rules: one trigger, one proof, one ask. No attachments, no calendar link in email #1. Send Tue–Thu, 8–10 a.m. prospect time."""
+SEND: Tue–Thu 8–10 a.m. their time. One trigger, one proof, one ask."""
 
 def main():
     assert len(ENTRY) <= 1000, f"entry too long: {len(ENTRY)} chars"
